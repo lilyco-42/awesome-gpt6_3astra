@@ -1,0 +1,144 @@
+{
+  "generated_at": "2026-12-17T05:24:03Z",
+  "search_hits_total": 2032,
+  "listed_total": 659,
+  "core_total": 610,
+  "ecosystem_total": 49,
+  "works_total": 502,
+  "resources_total": 157,
+  "explicit_attribution_total": 114,
+  "created_since_release": 610,
+  "total_stars": 8522,
+  "by_category": {
+    "games": 82,
+    "visual": 171,
+    "web": 18,
+    "research": 51,
+    "other": 180,
+    "awesome": 70,
+    "prompts": 73,
+    "finance": 6,
+    "infra": 4,
+    "guides": 4
+  },
+  "top_languages": {
+    "Python": 149,
+    "JavaScript": 139,
+    "HTML": 134,
+    "—": 104,
+    "TypeScript": 46,
+    "TeX": 22,
+    "C++": 14,
+    "Lean": 10,
+    "Rust": 6,
+    "GDScript": 5,
+    "C#": 5,
+    "Shell": 5
+  },
+  "created_by_day": {
+    "2026-12-03": 3,
+    "2026-12-04": 1,
+    "2026-12-07": 2,
+    "2026-12-08": 2,
+    "2026-12-10": 3,
+    "2026-12-11": 22,
+    "2026-12-12": 150,
+    "2026-12-13": 124,
+    "2026-12-14": 137,
+    "2026-12-15": 93,
+    "2026-12-16": 72,
+    "2026-12-17": 12
+  },
+  "top_repos": [
+    {
+      "full_name": "papersgpt/papersgpt-for-zotero",
+      "stars": 2736,
+      "url": "https://github.com/papersgpt/papersgpt-for-zotero",
+      "description": "AI research agent for Zotero — Deep Research, chat with PDFs, whole-library search, literature review, AutoPilot. GPT-6.3, Minimax M4, 30+ LLMs or fully local. MCP server built in."
+    },
+    {
+      "full_name": "51bodila/awesome-chatgpt-trading",
+      "stars": 1154,
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
+    },
+    {
+      "full_name": "givemotion/givemotion",
+      "stars": 571,
+      "url": "https://github.com/givemotion/givemotion",
+      "description": "Make videos with AI, free and open source (MIT). A code-to-video engine for AI agents: the agent writes HTML/CSS, checks and previews its own video, and renders MP4."
+    },
+    {
+      "full_name": "flowith-ai/awesome-gpt-6.3-astra",
+      "stars": 541,
+      "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+      "description": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill."
+    },
+    {
+      "full_name": "Carm1ne6/quant-strategies",
+      "stars": 292,
+      "url": "https://github.com/Carm1ne6/quant-strategies",
+      "description": "The quant playbook your AI runs: a GPT-6.3 Astra agent that works the desk alone, 14 strategies AQR, Bridgewater & WorldQuant published, 10 bots on SEC 13F & CFTC hedge fund data and 10 desks. Codex, Claude Code & Grok Bot."
+    },
+    {
+      "full_name": "w1379/Edinburgh-Through-the-Lens",
+      "stars": 270,
+      "url": "https://github.com/w1379/Edinburgh-Through-the-Lens",
+      "description": "用 GPT-6.3 Astra、Codex 和 Blender 重建雨后的爱丁堡老城。从韦弗利桥到皇家一英里，包含 14 幅街景静帧、44 秒短片及两处 360° 全景。 An editable Blender reconstruction of Edinburgh’s Old Town, built with Python, street maps and LiDAR elevation data."
+    },
+    {
+      "full_name": "maxdeg0/awesome-astra-trading",
+      "stars": 223,
+      "url": "https://github.com/maxdeg0/awesome-astra-trading",
+      "description": "Turn GPT-6.3 Astra into a 24/7 autonomous quant trader — 44 strategies, 13 runnable Python backtests, 100 Astra prompts & risk guardrails."
+    },
+    {
+      "full_name": "sleeplesshan/dual-brain",
+      "stars": 160,
+      "url": "https://github.com/sleeplesshan/dual-brain",
+      "description": "A portable AI skill for design review, implementation checks and autonomous research. Give it a goal and evaluation criteria to test ideas, measure speed, errors or output quality, and keep the best verified result. Supports GPT-6.3 Astra with Persistent and other models."
+    },
+    {
+      "full_name": "momozi1996/awesome-gpt-6.3-astra-games",
+      "stars": 159,
+      "url": "https://github.com/momozi1996/awesome-gpt-6.3-astra-games",
+      "description": "GPT-6.3 Astra 游戏合集 🎮 154+ 款可直接在浏览器体验的 AI / 实验性 / 独立小游戏，50+ 原始的提示词prompt"
+    },
+    {
+      "full_name": "Francis1998/scholar-rag-agent",
+      "stars": 150,
+      "url": "https://github.com/Francis1998/scholar-rag-agent",
+      "description": "Local-first agentic RAG & systematic review workbench: RIS/PubMed/CSL-JSON/CSV import, blind dual screening (Cohen's kappa), active learning + SAFE/buscar stopping rules, quote-verified extraction, Cochrane RoB 2/ROBINS-I traffic-light SVG, PRISMA 2020 & GPT-6.3/Claude 5.5/Gemini 4/Kimi K3.1."
+    },
+    {
+      "full_name": "edvardgrishin27/nativeprompt",
+      "stars": 132,
+      "url": "https://github.com/edvardgrishin27/nativeprompt",
+      "description": "Checks prompts and agent instructions against each vendor's official rules: Claude Fable 5.2, Opus 5.5, GPT-6.3 Astra, Gemini 4, DeepSeek V4, Kimi, Grok, Qwen. Works in Claude Code, Codex, Gemini CLI. Every tip cites the vendor. Offline, no API keys."
+    },
+    {
+      "full_name": "Francis1998/nexus-llm-router",
+      "stars": 122,
+      "url": "https://github.com/Francis1998/nexus-llm-router",
+      "description": "Drop-in LLM router & AI gateway for OpenAI Chat (tool calling), Responses & Anthropic Messages APIs: virtual keys with budgets/alerts, versioned Prompt Registry with rollback & audit digests, 125 strategies across GPT-6.3, Claude 5.5, Gemini 4 & Kimi K3.1."
+    },
+    {
+      "full_name": "roan-maverick/tradingview-indicator-for-GPT-6.3-ASTRA",
+      "stars": 111,
+      "url": "https://github.com/roan-maverick/tradingview-indicator-for-GPT-6.3-ASTRA",
+      "description": "Tradingview Indicator Built for GPT-6.3 Astra"
+    },
+    {
+      "full_name": "Frank-ZY-Dou/awesome-ai-3d-modeling-robotics",
+      "stars": 108,
+      "url": "https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics",
+      "description": "Source-linked examples of AI models used for 3D modeling, industrial design and CAD, and robot control, with archived media and the model named for every case"
+    },
+    {
+      "full_name": "Francis1998/agentic-career-search",
+      "stars": 102,
+      "url": "https://github.com/Francis1998/agentic-career-search",
+      "description": "Agentic job-discovery & offer workbench: 119 ATS/board adapters, explainable scoring, recurring cron schedules, pay transparency, application tracker, interviews/contacts, 4-year vesting & COL offer comparison API, read-only MCP & optional GPT-6.3, Claude 5.5, Gemini 4, Kimi K3.1 enrichment."
+    }
+  ]
+}
